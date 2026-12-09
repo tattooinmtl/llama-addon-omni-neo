@@ -1,0 +1,6 @@
+C:\models\speech.cpp\models
+C:\models\
+C:\models\DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M
+C:\models\MiniCPM-V-4_7-35B-A3B
+C:\models\Qwythos-27B
+C:\models\spark26

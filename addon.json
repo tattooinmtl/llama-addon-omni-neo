@@ -1,0 +1,9 @@
+{
+  "name": "llama",
+  "title": "Llama.cpp servers",
+  "version": "0.1.0",
+  "description": "Sets up local llama.cpp servers for Omni-Neo: separate Dory, Qwen 3.5, and Spark 2.6 variants, model folders, and the bat that starts each server.",
+  "requires": {"omni_neo": ">=0.1.0"},
+  "skill": "skill/SKILL.md",
+  "files": ["addon.json", "README.md", "LICENSE", "exe_main.py", "build_exe.ps1", "pathsModels.txt", "skill/SKILL.md"]
+}
